@@ -1,0 +1,121 @@
+{
+  "selected_model": "Random Forest tuned",
+  "test_metrics": {
+    "MAE": 357.7076697543366,
+    "MSE": 802220.350359395,
+    "RMSE": 895.6675445495359,
+    "R2": 0.2758979009166429
+  },
+  "features": [
+    "product_category",
+    "product_name",
+    "state",
+    "sales_channel",
+    "quantity",
+    "customer_age",
+    "order_month",
+    "order_weekday",
+    "is_weekend",
+    "age_group"
+  ],
+  "categories": {
+    "product_category": [
+      "Apparel",
+      "Beauty",
+      "Books",
+      "Electronics",
+      "Grocery",
+      "Home",
+      "Sports"
+    ],
+    "product_name": [
+      "Cereal",
+      "Coffee Beans",
+      "Coffee Maker",
+      "Cookbook",
+      "Desk Lamp",
+      "Dumbbells",
+      "Headphones",
+      "Jacket",
+      "Jeans",
+      "Moisturizer",
+      "Monitor",
+      "Novel",
+      "Olive Oil",
+      "Pillow",
+      "Planner",
+      "Serum",
+      "Shampoo",
+      "Smartwatch",
+      "Sneakers",
+      "Storage Box",
+      "Sunscreen",
+      "T-Shirt",
+      "Tea",
+      "Tennis Racket",
+      "Textbook",
+      "USB-C Cable",
+      "Water Bottle",
+      "Yoga Mat"
+    ],
+    "state": [
+      "AZ",
+      "CA",
+      "FL",
+      "IL",
+      "MA",
+      "NY",
+      "TX",
+      "WA"
+    ],
+    "sales_channel": [
+      "In Store",
+      "Marketplace",
+      "Mobile App",
+      "Website"
+    ]
+  },
+  "parameters": {
+    "bootstrap": true,
+    "ccp_alpha": 0.0,
+    "criterion": "squared_error",
+    "max_depth": 14,
+    "max_features": 0.8,
+    "max_leaf_nodes": null,
+    "max_samples": null,
+    "min_impurity_decrease": 0.0,
+    "min_samples_leaf": 30,
+    "min_samples_split": 2,
+    "min_weight_fraction_leaf": 0.0,
+    "monotonic_cst": null,
+    "n_estimators": 40,
+    "n_jobs": -1,
+    "oob_score": false,
+    "random_state": 42,
+    "verbose": 0,
+    "warm_start": false
+  },
+  "split": {
+    "train": 154724,
+    "validation": 38679,
+    "test": 48588,
+    "validation_start": "2025-10-23 00:00:00",
+    "test_start": "2026-04-07 00:00:00",
+    "strategy": "chronological whole-day 64/16/20; final refit on development"
+  },
+  "excluded_missing_target_or_date": 6009,
+  "quick_test": false,
+  "versions": {
+    "pandas": "3.1.1",
+    "numpy": "2.5.5",
+    "scikit-learn": "1.9.1",
+    "joblib": "1.6.0",
+    "streamlit": "1.67.0"
+  },
+  "limitations": [
+    "Input availability before pricing requires stakeholder confirmation.",
+    "Recorded gross order value is not realized revenue.",
+    "Inconsistent totals and positive outliers retained; errors may be large.",
+    "Permutation importance is global, not an explanation of a single prediction."
+  ]
+}

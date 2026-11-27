@@ -1,0 +1,71 @@
+{
+  "metadata_sha256": "ca175f998e82573d22523d5cb3d66a368cae67ae75ceb9a7253060b371c71c26",
+  "full_dataset": {
+    "orders": 248000,
+    "recorded_value": 135385331.57000002,
+    "average_value": 552.1920056856652,
+    "valued_orders": 245178,
+    "categories": 7,
+    "channels": 4,
+    "date_start": "2024-01-01",
+    "date_end": "2026-10-31"
+  },
+  "training_period": {
+    "start": "2024-01-01",
+    "end": "2026-04-06",
+    "rows": 193403,
+    "quantity_min": 1.0,
+    "quantity_max": 6.0
+  },
+  "product_category_mapping": {
+    "Apparel": [
+      "Jacket",
+      "Jeans",
+      "Sneakers",
+      "T-Shirt"
+    ],
+    "Beauty": [
+      "Moisturizer",
+      "Serum",
+      "Shampoo",
+      "Sunscreen"
+    ],
+    "Books": [
+      "Cookbook",
+      "Novel",
+      "Planner",
+      "Textbook"
+    ],
+    "Electronics": [
+      "Headphones",
+      "Monitor",
+      "Smartwatch",
+      "USB-C Cable"
+    ],
+    "Grocery": [
+      "Cereal",
+      "Coffee Beans",
+      "Olive Oil",
+      "Tea"
+    ],
+    "Home": [
+      "Coffee Maker",
+      "Desk Lamp",
+      "Pillow",
+      "Storage Box"
+    ],
+    "Sports": [
+      "Dumbbells",
+      "Tennis Racket",
+      "Water Bottle",
+      "Yoga Mat"
+    ]
+  },
+  "mapping_evidence": {
+    "source": "Model development rows before the test boundary; no target values used to assign categories.",
+    "rule": "Unique dominant category, at least 90% agreement and 500 supporting observations per product.",
+    "minimum_agreement": 0.9481720745852298,
+    "conflicting_observations": 8241,
+    "note": "Empirically verified dominant associations, not a source-owner-verified catalogue. Conflicting source rows are retained; no training labels were changed."
+  }
+}

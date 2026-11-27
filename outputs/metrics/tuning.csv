@@ -1,0 +1,9 @@
+model,parameters,cv_RMSE
+Decision Tree,"{'model__max_depth': 6, 'model__min_samples_leaf': 30}",891.1431627415919
+Decision Tree,"{'model__max_depth': 6, 'model__min_samples_leaf': 100}",890.9828653686897
+Decision Tree,"{'model__max_depth': 14, 'model__min_samples_leaf': 30}",894.7305714069488
+Decision Tree,"{'model__max_depth': 14, 'model__min_samples_leaf': 100}",889.249949206897
+Random Forest,"{'model__max_depth': 6, 'model__min_samples_leaf': 30}",887.3802033467446
+Random Forest,"{'model__max_depth': 6, 'model__min_samples_leaf': 100}",888.0251017301963
+Random Forest,"{'model__max_depth': 14, 'model__min_samples_leaf': 30}",881.484287278225
+Random Forest,"{'model__max_depth': 14, 'model__min_samples_leaf': 100}",884.809060161625

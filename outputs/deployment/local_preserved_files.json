@@ -1,0 +1,10 @@
+{
+  "app/ui.py": "5d6b2fd995e809a2018d99e5456858d2b199446c6ad5cec857a912a05161afa9",
+  "app/__init__.py": "30ccea3b1b8cd13ed45de4a9b1fc84035e6bb599ed06ada28bb652a5021f4cbc",
+  "app/logic.py": "0d0098da429b11cc545fd637ee9d21420a9f6b9cf58ca5bcd7d1430ed17e08a5",
+  "app/app.py": "31c96a2bca5aaff310593f9f890e2280f12d5e7d6df10a8ee7d5d988e201af0f",
+  ".streamlit/config.toml": "83aeed09a65d075d4a0ed7dc4538c40c6bc9b4c36087da265b61b52f11d6b3cb",
+  "models/best_model.joblib": "79cad676426f930d640bcf7713aff1fae13d4b1be49d7da1ae89f15f5fc426da",
+  "models/model_metadata.json": "ca175f998e82573d22523d5cb3d66a368cae67ae75ceb9a7253060b371c71c26",
+  "data/raw/dirty_ecommerce_250k.csv": "0a8fdf5aabab5187c4e1f481ef708f3cec78f8af2b7f835c001b0a9d2a7611ef"
+}

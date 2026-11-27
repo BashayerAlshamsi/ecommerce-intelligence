@@ -1,0 +1,197 @@
+product_name,product_category,observations
+Cereal,Apparel,65
+Cereal,Beauty,23
+Cereal,Books,23
+Cereal,Electronics,105
+Cereal,Grocery,6392
+Cereal,Home,67
+Cereal,Sports,28
+Coffee Beans,Apparel,55
+Coffee Beans,Beauty,27
+Coffee Beans,Books,17
+Coffee Beans,Electronics,122
+Coffee Beans,Grocery,6468
+Coffee Beans,Home,59
+Coffee Beans,Sports,25
+Coffee Maker,Apparel,75
+Coffee Maker,Beauty,34
+Coffee Maker,Books,31
+Coffee Maker,Electronics,134
+Coffee Maker,Grocery,20
+Coffee Maker,Home,6386
+Coffee Maker,Sports,31
+Cookbook,Apparel,59
+Cookbook,Beauty,33
+Cookbook,Books,6387
+Cookbook,Electronics,123
+Cookbook,Grocery,27
+Cookbook,Home,53
+Cookbook,Sports,24
+Desk Lamp,Apparel,50
+Desk Lamp,Beauty,29
+Desk Lamp,Books,24
+Desk Lamp,Electronics,110
+Desk Lamp,Grocery,36
+Desk Lamp,Home,6403
+Desk Lamp,Sports,32
+Dumbbells,Apparel,70
+Dumbbells,Beauty,28
+Dumbbells,Books,34
+Dumbbells,Electronics,127
+Dumbbells,Grocery,36
+Dumbbells,Home,58
+Dumbbells,Sports,6458
+Headphones,Apparel,66
+Headphones,Beauty,38
+Headphones,Books,32
+Headphones,Electronics,6600
+Headphones,Grocery,26
+Headphones,Home,61
+Headphones,Sports,24
+Jacket,Apparel,6496
+Jacket,Beauty,32
+Jacket,Books,27
+Jacket,Electronics,103
+Jacket,Grocery,30
+Jacket,Home,52
+Jacket,Sports,22
+Jeans,Apparel,6392
+Jeans,Beauty,36
+Jeans,Books,29
+Jeans,Electronics,98
+Jeans,Grocery,40
+Jeans,Home,62
+Jeans,Sports,34
+Moisturizer,Apparel,59
+Moisturizer,Beauty,6287
+Moisturizer,Books,31
+Moisturizer,Electronics,105
+Moisturizer,Grocery,25
+Moisturizer,Home,53
+Moisturizer,Sports,33
+Monitor,Apparel,52
+Monitor,Beauty,24
+Monitor,Books,25
+Monitor,Electronics,6411
+Monitor,Grocery,30
+Monitor,Home,75
+Monitor,Sports,26
+Novel,Apparel,62
+Novel,Beauty,26
+Novel,Books,6462
+Novel,Electronics,104
+Novel,Grocery,34
+Novel,Home,54
+Novel,Sports,32
+Olive Oil,Apparel,68
+Olive Oil,Beauty,23
+Olive Oil,Books,32
+Olive Oil,Electronics,103
+Olive Oil,Grocery,6464
+Olive Oil,Home,55
+Olive Oil,Sports,31
+Pillow,Apparel,61
+Pillow,Beauty,29
+Pillow,Books,33
+Pillow,Electronics,130
+Pillow,Grocery,26
+Pillow,Home,6578
+Pillow,Sports,27
+Planner,Apparel,55
+Planner,Beauty,34
+Planner,Books,6533
+Planner,Electronics,109
+Planner,Grocery,23
+Planner,Home,76
+Planner,Sports,18
+Serum,Apparel,59
+Serum,Beauty,6541
+Serum,Books,27
+Serum,Electronics,129
+Serum,Grocery,34
+Serum,Home,56
+Serum,Sports,29
+Shampoo,Apparel,60
+Shampoo,Beauty,6601
+Shampoo,Books,27
+Shampoo,Electronics,128
+Shampoo,Grocery,19
+Shampoo,Home,53
+Shampoo,Sports,37
+Smartwatch,Apparel,48
+Smartwatch,Beauty,27
+Smartwatch,Books,25
+Smartwatch,Electronics,6491
+Smartwatch,Grocery,32
+Smartwatch,Home,46
+Smartwatch,Sports,27
+Sneakers,Apparel,6549
+Sneakers,Beauty,26
+Sneakers,Books,20
+Sneakers,Electronics,110
+Sneakers,Grocery,27
+Sneakers,Home,60
+Sneakers,Sports,26
+Storage Box,Apparel,53
+Storage Box,Beauty,37
+Storage Box,Books,25
+Storage Box,Electronics,117
+Storage Box,Grocery,30
+Storage Box,Home,6508
+Storage Box,Sports,23
+Sunscreen,Apparel,51
+Sunscreen,Beauty,6441
+Sunscreen,Books,38
+Sunscreen,Electronics,98
+Sunscreen,Grocery,28
+Sunscreen,Home,55
+Sunscreen,Sports,37
+T-Shirt,Apparel,6567
+T-Shirt,Beauty,25
+T-Shirt,Books,18
+T-Shirt,Electronics,137
+T-Shirt,Grocery,42
+T-Shirt,Home,66
+T-Shirt,Sports,25
+Tea,Apparel,45
+Tea,Beauty,30
+Tea,Books,35
+Tea,Electronics,113
+Tea,Grocery,6554
+Tea,Home,44
+Tea,Sports,27
+Tennis Racket,Apparel,65
+Tennis Racket,Beauty,31
+Tennis Racket,Books,26
+Tennis Racket,Electronics,96
+Tennis Racket,Grocery,23
+Tennis Racket,Home,63
+Tennis Racket,Sports,6413
+Textbook,Apparel,55
+Textbook,Beauty,23
+Textbook,Books,6414
+Textbook,Electronics,104
+Textbook,Grocery,32
+Textbook,Home,56
+Textbook,Sports,28
+USB-C Cable,Apparel,44
+USB-C Cable,Beauty,27
+USB-C Cable,Books,42
+USB-C Cable,Electronics,6550
+USB-C Cable,Grocery,25
+USB-C Cable,Home,62
+USB-C Cable,Sports,31
+Water Bottle,Apparel,55
+Water Bottle,Beauty,23
+Water Bottle,Books,36
+Water Bottle,Electronics,116
+Water Bottle,Grocery,27
+Water Bottle,Home,54
+Water Bottle,Sports,6482
+Yoga Mat,Apparel,42
+Yoga Mat,Beauty,28
+Yoga Mat,Books,16
+Yoga Mat,Electronics,105
+Yoga Mat,Grocery,21
+Yoga Mat,Home,65
+Yoga Mat,Sports,6456

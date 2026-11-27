@@ -1,0 +1,12 @@
+{
+  "models/best_model.joblib": "79cad676426f930d640bcf7713aff1fae13d4b1be49d7da1ae89f15f5fc426da",
+  "models/model_metadata.json": "ca175f998e82573d22523d5cb3d66a368cae67ae75ceb9a7253060b371c71c26",
+  "data/raw/dirty_ecommerce_250k.csv": "0a8fdf5aabab5187c4e1f481ef708f3cec78f8af2b7f835c001b0a9d2a7611ef",
+  "data/sample_data.csv": "10a8f497a29e615425cdc0b14dad44fdbbe1ac25ab8de2b2ba82ddf651458668",
+  "notebooks/01_data_understanding.ipynb": "40c57e36d024f3e9a22d274bc1424e1c5bb73f9474d0d972d02e81f0597ae0a6",
+  "notebooks/02_data_preparation.ipynb": "1cc9d0ea01ecba7f58bc2e7823a1d12e754768346b3521288c8f0f634b19d35e",
+  "notebooks/03_eda_feature_engineering.ipynb": "e78cc7d0c0ada8441e4ebc8b024caa3a77880a23466494a1bbe17616145794c8",
+  "notebooks/04_model_development.ipynb": "c68c4b4ab9abfb516ef41c94d23556cc2fe68fff5d1fcbf48eb441094b5d895e",
+  "notebooks/05_model_tuning_evaluation.ipynb": "71ab8d18f2fa8b86ec256c78881f233b52ec6c2d873dd078e711944a1d61623e",
+  "Data_Science_Final_Project.ipynb": "1ee1b49b08a81f66d94c60d7d7ca87c354309c7eb9740bb448ae9ecfe18bb9fb"
+}

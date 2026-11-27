@@ -1,0 +1,64 @@
+{
+  "status": "PASS",
+  "errors": [],
+  "candidate_files": 104,
+  "candidate_total_bytes": 6723631,
+  "largest_files": [
+    {
+      "path": "models/best_model.joblib",
+      "bytes": 2209017
+    },
+    {
+      "path": "outputs/metrics/test_predictions.csv",
+      "bytes": 2153696
+    },
+    {
+      "path": "data/sample_data.csv",
+      "bytes": 1395439
+    },
+    {
+      "path": "outputs/figures/actual_predicted.png",
+      "bytes": 97192
+    },
+    {
+      "path": "outputs/figures/residuals.png",
+      "bytes": 89254
+    }
+  ],
+  "python": "3.15.0",
+  "runtime_versions": {
+    "pandas": "3.1.1",
+    "numpy": "2.5.5",
+    "scikit-learn": "1.9.1",
+    "scipy": "1.18.1",
+    "joblib": "1.6.0",
+    "threadpoolctl": "3.8.0",
+    "streamlit": "1.67.0",
+    "plotly": "7.2.0"
+  },
+  "model_predictions_checked": 28,
+  "model_sha256": "79cad676426f930d640bcf7713aff1fae13d4b1be49d7da1ae89f15f5fc426da",
+  "ui_context_metadata_hash_matches": true,
+  "git_branch": "main",
+  "git_remotes_present": false,
+  "private_paths_ignored": [
+    "data/raw/dirty_ecommerce_250k.csv",
+    "data/processed/cleaned_anonymized.csv",
+    ".env",
+    ".env.production",
+    ".streamlit/secrets.toml",
+    ".aws/credentials",
+    "credentials-private.json",
+    "secret.pem",
+    "outputs/ui_review/server.log",
+    ".venv/bin/python"
+  ],
+  "publication_evidence_pending": [
+    "Formal public distribution licence not selected; genuine real-dataset-search evidence pending",
+    "Written synthetic-use approval date/evidence reference and prior timing; remaining instructor milestones",
+    "Historical generation details and student-authored academic explanations",
+    "GitHub/Streamlit account authentication and verification of the actual public URLs"
+  ],
+  "public_release_authorization": "User authorized code, synthetic sample and trained model on GitHub and Streamlit Community Cloud; private information, credentials and unnecessary raw data excluded",
+  "privacy_scope": "Direct identifiers, contact-like values, high-confidence credentials, notebook errors and private paths checked in Git candidates. Quasi-identifiers and model artifacts still require owner/rights review."
+}

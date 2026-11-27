@@ -1,0 +1,100 @@
+{
+  "status": "Public release authorized; final privacy checks and GitHub/Streamlit account authentication in progress",
+  "git": {
+    "branch": "main",
+    "staged_file_count": 104,
+    "commits": 0,
+    "remotes": 0,
+    "published": false
+  },
+  "entrypoint": "app/app.py",
+  "cloud_python_selection": "3.15 (Advanced settings)",
+  "local_clean_runtime": {
+    "python": "3.15.0",
+    "platform": "macOS ARM64; isolated runtime-plus-pytest virtual environment",
+    "pip_check": "No broken requirements found",
+    "regression_tests": "..............................                                           [100%]\n30 passed in 19.50s",
+    "raw_source_csv_present": false,
+    "full_processed_csv_present": false,
+    "preflight": "PASS",
+    "genuine_predictions_checked": 28
+  },
+  "linux_dependency_check": {
+    "status": "PASS",
+    "target": "CPython 3.15 / Linux x86_64",
+    "scope": "Binary-wheel resolution only; actual Linux execution and Cloud deployment have not occurred."
+  },
+  "privacy": {
+    "preflight": "PASS",
+    "direct_identifiers_in_descriptive_export": "Removed, and generator now applies the same filtering",
+    "secrets_raw_data_environments_logs_screenshots": "Excluded from Git",
+    "scope": "Direct identifier/contact and high-confidence credential scan; no guarantee against reidentification of quasi-identifiers. Source-owner rights/privacy approval still required."
+  },
+  "preservation": {
+    "unchanged_hash_checks": {
+      "app/ui.py": true,
+      "app/__init__.py": true,
+      "app/logic.py": true,
+      ".streamlit/config.toml": true,
+      "models/best_model.joblib": true,
+      "models/model_metadata.json": true,
+      "data/raw/dirty_ecommerce_250k.csv": true
+    },
+    "notebooks": {
+      "notebooks/01_data_understanding.ipynb": true,
+      "notebooks/02_data_preparation.ipynb": true,
+      "notebooks/03_eda_feature_engineering.ipynb": true,
+      "notebooks/04_model_development.ipynb": true,
+      "notebooks/05_model_tuning_evaluation.ipynb": true,
+      "Data_Science_Final_Project.ipynb": true
+    },
+    "app_py_change": "Report cache now includes file modification time. Visual layout and theme were not changed."
+  },
+  "largest_publishable_file": {
+    "path": "models/best_model.joblib",
+    "bytes": 2209017
+  },
+  "github_file_limit_bytes": 104857600,
+  "remaining_user_steps": [
+    "In VS Code Source Control, create the initial local commit from the reviewed staged files using the prepared message.",
+    "Create the initial commit in VS Code, then use Publish to GitHub for a public repository under the existing release authorization.",
+    "Connect Streamlit Community Cloud to that repository and deploy main / app/app.py with Python 3.15.",
+    "Verify the actual public URLs and record them in README.",
+    "Complete remaining student-authored academic evidence; no approvals or search history are fabricated."
+  ],
+  "instructions": "docs/deployment.md",
+  "provenance_update": {
+    "confirmed": "Synthetic ChatGPT-assisted generation; original generator supplied; no external dataset source URL",
+    "consistency_report": "outputs/data_quality/generator_consistency.json",
+    "scope": "Structural read-only checks passed; generator not executed; no dataset regeneration",
+    "licence": "Not yet selected",
+    "instructor_approval": "Written instructor approval to use the synthetic dataset for CDS 4003 confirmed by the team; approval date and evidence reference not provided",
+    "user_confirmed_usage": {
+      "intended_use": "Academic and educational use for the CDS 4003 project",
+      "dataset_content": "Simulated e-commerce records; no real customer information used (team-confirmed)",
+      "external_third_party_dataset_licence": "None",
+      "formal_public_distribution_licence": "Not yet selected",
+      "public_distribution_permission": "Authorized by the user for project code, the synthetic dataset sample and the trained model on GitHub and Streamlit Community Cloud; private information, credentials and unnecessary raw data are excluded",
+      "instructor_approval": "Written instructor approval to use the synthetic dataset for CDS 4003 confirmed by the team; approval date and evidence reference not provided"
+    }
+  },
+  "latest_preparation_check": {
+    "regression_tests": "................................                                         [100%]\n32 passed in 19.31s",
+    "preflight": "PASS",
+    "instructor_synthetic_use_approval": "Confirmed by the team",
+    "public_distribution_permission": "Authorized by the user for project code, the synthetic dataset sample and the trained model on GitHub and Streamlit Community Cloud; private information, credentials and unnecessary raw data are excluded",
+    "formal_public_distribution_licence": "Not yet selected",
+    "remote_configured": false,
+    "published": false
+  },
+  "release_readiness": {
+    "authorization": "User authorized public GitHub publication and Streamlit Community Cloud deployment of code/sample/model",
+    "privacy_model_preflight": "PASS",
+    "documentation_tests": ".....                                                                    [100%]\n5 passed in 0.23s",
+    "github_account_connection": "User will authenticate manually through VS Code built-in GitHub functionality; not independently verified",
+    "commit_identity": "User-confirmed GitHub no-reply email and existing public author name configured locally; effective author and committer verified. Global settings unchanged.",
+    "repository_created": false,
+    "cloud_app_deployed": false,
+    "publishing_workflow": "Manual VS Code Publish to GitHub; no GitHub plugin or CLI installation requested"
+  }
+}

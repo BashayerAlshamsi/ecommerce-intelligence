@@ -1,0 +1,58 @@
+{
+  "url": "http://127.0.0.1:8502",
+  "pages": {
+    "Home": {
+      "loaded": true,
+      "desktop_horizontal_overflow": false,
+      "mobile_horizontal_overflow": false
+    },
+    "Business Dashboard": {
+      "loaded": true,
+      "desktop_horizontal_overflow": false,
+      "mobile_horizontal_overflow": false
+    },
+    "Data Quality": {
+      "loaded": true,
+      "desktop_horizontal_overflow": false,
+      "mobile_horizontal_overflow": false
+    },
+    "EDA": {
+      "loaded": true,
+      "desktop_horizontal_overflow": false,
+      "mobile_horizontal_overflow": false
+    },
+    "Model Performance": {
+      "loaded": true,
+      "desktop_horizontal_overflow": false,
+      "mobile_horizontal_overflow": false
+    },
+    "Order Value Prediction": {
+      "loaded": true,
+      "desktop_horizontal_overflow": false,
+      "mobile_horizontal_overflow": false
+    },
+    "About Project": {
+      "loaded": true,
+      "desktop_horizontal_overflow": false,
+      "mobile_horizontal_overflow": false
+    }
+  },
+  "downloads": [
+    "filtered_anonymized_sample.csv",
+    "quality_report.json",
+    "product_category_mapping.csv",
+    "descriptive_statistics.csv",
+    "student_review_checklist.md"
+  ],
+  "style_checks": {
+    "styleRefreshed": true,
+    "contentPadding": "73.6px",
+    "cardTestIds": [
+      "stRadioOption",
+      "stBaseButton-primary",
+      "stBaseButton-secondary",
+      "stVerticalBlock"
+    ]
+  },
+  "browser_errors": []
+}

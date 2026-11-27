@@ -1,0 +1,31 @@
+{
+  "scope": "Development validation only; historical holdout not reevaluated. Deployed pipeline and prior test results preserved.",
+  "training_rows": 154724,
+  "validation_rows": 38679,
+  "best_candidate": "HistGradientBoosting flexible",
+  "best_validation_metrics": {
+    "MAE": 347.358340639814,
+    "MSE": 759078.4304922777,
+    "RMSE": 871.2510720178643,
+    "R2": 0.27855341790682675
+  },
+  "candidate_cv_RMSE_mean": 875.5875097223388,
+  "candidate_cv_RMSE_std": 14.46525688199797,
+  "candidate_cv_RMSE_folds": [
+    859.8461809164756,
+    894.7729171874244,
+    872.1434310631164
+  ],
+  "deployed_validation_RMSE": 874.9396405207835,
+  "validation_RMSE_change": -3.6885685029192246,
+  "deployed_model_changed": false,
+  "decision": "Retain the existing deployed pipeline. Candidate results are development evidence only; a fresh future holdout is required before claiming improved generalization.",
+  "leakage_controls": [
+    "Same original chronological boundaries.",
+    "Only existing approved pre-pricing predictors.",
+    "No target repair, filtering on target magnitude, or target-derived features.",
+    "Imputation, encoding and scaling fitted on training rows / within each CV fold.",
+    "No candidate fitted on validation rows.",
+    "Holdout results not consulted to rank candidates."
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "source_unchanged": true,
+  "full_pipeline_executed": true,
+  "quick_mode_used_for_final": false,
+  "notebooks_executed_without_errors": {
+    "Data_Science_Final_Project.ipynb": true,
+    "01_data_understanding.ipynb": true,
+    "02_data_preparation.ipynb": true,
+    "03_eda_feature_engineering.ipynb": true,
+    "04_model_development.ipynb": true,
+    "05_model_tuning_evaluation.ipynb": true
+  },
+  "pytest_result": "......                                                                   [100%]\n6 passed in 3.32s",
+  "public_files_over_100MB": [],
+  "largest_public_file_bytes": 2209017,
+  "publication": "Not performed",
+  "missing_evidence": [
+    "source",
+    "licence",
+    "search evidence",
+    "milestone approvals",
+    "original generator and approval if synthetic"
+  ]
+}

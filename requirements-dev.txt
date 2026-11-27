@@ -1,0 +1,4 @@
+-r requirements-training.txt
+pytest==9.2.0
+# Optional browser testing tool; no browser installation is needed for the app.
+playwright==1.65.2

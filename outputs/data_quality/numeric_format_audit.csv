@@ -1,0 +1,8 @@
+column,nonempty,plain_numeric,numeric_after_parsing,converted_format_or_word
+quantity,250000,249063,249542,479
+unit_price_usd,245565,243833,244380,547
+discount_pct,247062,245728,247062,1334
+shipping_cost_usd,247522,246743,247125,382
+order_total_usd,247311,247311,247311,0
+customer_age,242601,241458,241458,0
+delivery_days,250000,248916,249464,548

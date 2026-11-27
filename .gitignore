@@ -1,0 +1,50 @@
+# Private source and full processed data stay local.
+data/raw/**
+!data/raw/.gitkeep
+data/processed/**
+# Ignore any additional data file unless deliberately reviewed/allowlisted.
+data/*
+!data/raw/
+!data/processed/
+!data/sample_data.csv
+*dirty_ecommerce*.csv
+
+# Python environments, caches and build output.
+.venv/
+.venv-*/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+.coverage
+htmlcov/
+build/
+dist/
+*.egg-info/
+
+# Credentials, local account state and private configuration.
+.env
+.env.*
+.streamlit/secrets.toml
+**/.streamlit/secrets.toml
+.aws/
+.ssh/
+.codex/
+*.pem
+*.key
+credentials*.json
+*service-account*.json
+application_default_credentials.json
+
+# Local execution logs, browser captures and machine-specific diagnostics.
+*.log
+outputs/ui_review/*.png
+outputs/deployment/linux_resolution.json
+outputs/deployment/pip-*.json
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+outputs/deployment/local_environment.json

@@ -1,0 +1,57 @@
+rule,affected_rows
+order_id: missing token,0
+customer_id: missing token,0
+order_date: missing token,0
+ship_date: missing token,40950
+product_id: missing token,0
+product_category: missing token,4954
+product_name: missing token,0
+quantity: missing token,458
+unit_price_usd: missing token,4435
+discount_pct: missing token,2938
+shipping_cost_usd: missing token,2875
+order_total_usd: missing token,2689
+payment_method: missing token,7910
+payment_status: missing token,0
+order_status: missing token,0
+state: missing token,1972
+city: missing token,0
+postal_code: missing token,6662
+customer_age: missing token,7926
+customer_email: missing token,12512
+phone_number: missing token,10449
+sales_channel: missing token,0
+warehouse_id: missing token,6235
+delivery_days: missing token,536
+exact duplicate removal,2000
+conflicting order ID quarantine,0
+product_category: normalized label,11418
+payment_method: normalized label,14506
+payment_status: normalized label,6206
+order_status: normalized label,8448
+state: normalized label,1442
+city: normalized label,6461
+sales_channel: normalized label,7181
+invalid state,560
+quantity: unparseable,0
+quantity: impossible,1800
+unit_price_usd: unparseable,1173
+unit_price_usd: impossible,1131
+discount_pct: unparseable,0
+discount_pct: impossible,2524
+shipping_cost_usd: unparseable,0
+shipping_cost_usd: impossible,717
+order_total_usd: unparseable,0
+order_total_usd: impossible,156
+customer_age: unparseable,611
+customer_age: impossible,1752
+delivery_days: unparseable,0
+delivery_days: impossible,1067
+order_date: invalid or future,3231
+ship_date: invalid or future,2334
+flag_ship_before_order,0
+flag_total_inconsistent,9062
+flag_delivery_mismatch,192248
+flag_outlier_order_total_usd,26109
+flag_outlier_unit_price_usd,19914
+flag_outlier_quantity,0

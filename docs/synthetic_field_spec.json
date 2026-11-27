@@ -1,0 +1,122 @@
+{
+  "order_id": {
+    "definition": "Synthetic sequential order identifier; duplicated only when entire source rows are copied.",
+    "generator_base_rule": "Sequential formatted identifier, initially one per generated row.",
+    "intentional_quality_issues": "Final 0.8% of rows are exact copies of earlier rows, repeating identifiers."
+  },
+  "customer_id": {
+    "definition": "Synthetic customer identifier; excluded from predictors and public sample records.",
+    "generator_base_rule": "Random integer 1–70,000 formatted as a synthetic customer identifier.",
+    "intentional_quality_issues": "Repeated IDs represent repeated synthetic customers; final exact duplicates repeat records."
+  },
+  "order_date": {
+    "definition": "Synthetic order date; the generator uses explicit ISO, US slash, day-first hyphen and year-first slash formats.",
+    "generator_base_rule": "2024-01-01 plus a random offset from 0 through 1,034 days (through 2026-10-31).",
+    "intentional_quality_issues": "5.2% selected for mixed formats or impossible date strings; duplicate copying occurs last."
+  },
+  "ship_date": {
+    "definition": "Synthetic shipping date; excluded from prediction because it is a post-order field.",
+    "generator_base_rule": "Order date plus 0–4 days; initially absent for Processing and Cancelled orders.",
+    "intentional_quality_issues": "1.6% extra null injection; 4.5% of remaining nonnull dates selected for format changes or impossible dates."
+  },
+  "product_id": {
+    "definition": "Synthetic product identifier encoding the generator catalogue; excluded from predictors.",
+    "generator_base_rule": "Catalogue index formed from seven categories and four products per category; 28 distinct product IDs.",
+    "intentional_quality_issues": "No direct corruption; final duplicate copying repeats IDs."
+  },
+  "product_category": {
+    "definition": "Synthetic product category; label replacements can contradict the unchanged product ID/name.",
+    "generator_base_rule": "Uniform category index across Electronics, Home, Apparel, Books, Beauty, Sports and Grocery.",
+    "intentional_quality_issues": "1.4% nulls; 0.7% placeholders; 5% arbitrary spelling/synonym replacements, which can also create wrong categories."
+  },
+  "product_name": {
+    "definition": "Synthetic display name from the generator catalogue; the supplied script confirms all existing app category choices.",
+    "generator_base_rule": "One of four named products sampled within each generated category.",
+    "intentional_quality_issues": "No direct corruption; category replacements can create contradictory category/name pairs."
+  },
+  "quantity": {
+    "definition": "Synthetic item quantity; existing cleaner accepts positive whole numbers and parses the observed word two.",
+    "generator_base_rule": "Values 1–6 with probabilities 0.40, 0.29, 0.16, 0.08, 0.05, 0.02.",
+    "intentional_quality_issues": "1.1% replaced with negative, zero, numeric-word or unparseable values."
+  },
+  "unit_price_usd": {
+    "definition": "Synthetic unit price in USD; excluded as final-pricing leakage.",
+    "generator_base_rule": "Two-decimal uniform price within category ranges: Electronics 40–1400; Home 10–450; Apparel 12–250; Books 5–90; Beauty 6–170; Sports 15–600; Grocery 3–85.",
+    "intentional_quality_issues": "1.8% nulls; 1.6% replaced with negative, zero, extreme positive, currency-string or nonnumeric values."
+  },
+  "discount_pct": {
+    "definition": "Synthetic discount in percentage points; 0.5 remains 0.5 percent under the existing cleaner.",
+    "generator_base_rule": "Values 0, 5, 10, 15, 20, 25, 30 with probabilities 0.43, 0.17, 0.15, 0.10, 0.08, 0.05, 0.02.",
+    "intentional_quality_issues": "1.2% nulls; 1.8% replaced with negative/above-100 values, percent strings, a numeric word or 0.5."
+  },
+  "shipping_cost_usd": {
+    "definition": "Synthetic final shipping charge in USD; excluded as final-pricing leakage.",
+    "generator_base_rule": "Values 0, 4.99, 7.99, 12.99, 18.99 with probabilities 0.25, 0.29, 0.25, 0.15, 0.06.",
+    "intentional_quality_issues": "1% nulls; 0.6% replaced with negative values, a currency string or an unknown token."
+  },
+  "order_total_usd": {
+    "definition": "Synthetic recorded gross order value in USD; regression target, never repaired or imputed by this project.",
+    "generator_base_rule": "Initially round(quantity × unit_price × (1 − discount_pct/100) + shipping_cost, 2).",
+    "intentional_quality_issues": "1.1% nulls; 2.4% replaced with random two-decimal values from -250 to 9500; component corruption also causes inconsistencies."
+  },
+  "payment_method": {
+    "definition": "Synthetic payment method; EDA-only field, excluded from model predictors.",
+    "generator_base_rule": "Credit Card, Debit Card, PayPal, Apple Pay or Cash with probabilities 0.36, 0.27, 0.19, 0.13, 0.05.",
+    "intentional_quality_issues": "2.5% nulls; 0.9% missing tokens; 6.5% spelling/case/synonym replacements."
+  },
+  "payment_status": {
+    "definition": "Synthetic payment status sampled independently of order status; excluded from predictors.",
+    "generator_base_rule": "Paid, Pending, Refunded or Failed with probabilities 0.82, 0.09, 0.06, 0.03.",
+    "intentional_quality_issues": "2.5% case/spelling/synonym replacements; independence can produce business-status contradictions."
+  },
+  "order_status": {
+    "definition": "Synthetic fulfillment status sampled independently of payment status; excluded from predictors.",
+    "generator_base_rule": "Delivered, Shipped, Processing, Cancelled or Returned with probabilities 0.70, 0.12, 0.09, 0.06, 0.03.",
+    "intentional_quality_issues": "4% arbitrary label replacements can change apparent status, not only spelling."
+  },
+  "state": {
+    "definition": "Synthetic US state; initial city/state/postal combinations come from ten catalogue locations.",
+    "generator_base_rule": "State associated with a uniformly sampled location catalogue entry.",
+    "intentional_quality_issues": "0.6% placeholders; 1.2% arbitrary spelling/invalid-state replacements can contradict city and postal code."
+  },
+  "city": {
+    "definition": "Synthetic city label from the location catalogue; excluded from public sample records.",
+    "generator_base_rule": "One of ten US city/location entries; no actual customer addresses are sourced.",
+    "intentional_quality_issues": "3% arbitrary case/spelling replacements can also switch cities and contradict the state/postal code."
+  },
+  "postal_code": {
+    "definition": "Synthetic postal label from the location catalogue; preserve leading zeros; excluded from predictors/public sample.",
+    "generator_base_rule": "Text postal code paired with the sampled city and state.",
+    "intentional_quality_issues": "2.2% nulls; 1.5% invalid-format/length, blank or placeholder replacements."
+  },
+  "customer_age": {
+    "definition": "Synthetic age in years; base ages are 18–78; existing cleaner accepts 0–120 without changing that policy.",
+    "generator_base_rule": "Uniform integer draw from 18 through 78.",
+    "intentional_quality_issues": "3% nulls; 1.4% negative, zero, above-range, numeric-word or unparseable replacements."
+  },
+  "customer_email": {
+    "definition": "Synthetic generated contact string, not a verified contact; never imputed and excluded from public records.",
+    "generator_base_rule": "Constructed from the synthetic customer number and three example/test domain strings; no contact source is read.",
+    "intentional_quality_issues": "4.5% nulls; 0.6% missing tokens; 1.3% malformed replacements; no example addresses are reproduced in the documentation."
+  },
+  "phone_number": {
+    "definition": "Random synthetic US-style phone string; not sourced from customers, but random numbers may coincide with real numbers.",
+    "generator_base_rule": "Three independently random digit groups rendered in a US-style format.",
+    "intentional_quality_issues": "3.5% nulls; 0.8% missing tokens; 2.4% short, zero, alphabetic or invalid-format/length replacements; excluded from public records."
+  },
+  "sales_channel": {
+    "definition": "Synthetic sales channel sampled independently; confirm prediction-time availability before operational use.",
+    "generator_base_rule": "Website, Mobile App, Marketplace or In Store with probabilities 0.38, 0.33, 0.22, 0.07.",
+    "intentional_quality_issues": "3.5% arbitrary case/synonym replacements may change channel as well as formatting."
+  },
+  "warehouse_id": {
+    "definition": "Synthetic fulfillment warehouse identifier; excluded because pre-pricing availability is unverified.",
+    "generator_base_rule": "Uniform choice among five numbered warehouses.",
+    "intentional_quality_issues": "1.8% nulls; 0.7% missing tokens."
+  },
+  "delivery_days": {
+    "definition": "Synthetic estimated order-to-delivery days, drawn independently of the shipping-date lag; excluded from predictors.",
+    "generator_base_rule": "Uniform integer draw from 2 through 15, independently of the 0–4-day shipping lag.",
+    "intentional_quality_issues": "1.3% negative, zero, extreme duration, numeric-word or missing-token replacements; shipping-lag disagreement is not automatically an error."
+  }
+}

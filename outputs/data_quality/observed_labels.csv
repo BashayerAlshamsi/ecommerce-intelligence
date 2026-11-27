@@ -1,0 +1,115 @@
+column,raw_label,count
+product_category,Books,33334
+product_category,Grocery,33324
+product_category,Apparel,33280
+product_category,Beauty,33264
+product_category,Sports,33176
+product_category,Electronics,33113
+product_category,Home,33047
+product_category,,3301
+product_category, home ,1096
+product_category,Electronic,1076
+product_category,beauty & care,1064
+product_category,electronics,1062
+product_category,Home & Kitchen,1061
+product_category,APPAREL,1055
+product_category,Clothing,1046
+product_category,Electrnics,1032
+product_category,grocery,1021
+product_category,Sport,1019
+product_category,Books ,990
+product_category,ELECTRONICS,986
+product_category,?,348
+product_category,NULL,343
+product_category,Unknown,336
+product_category,N/A,322
+product_category, ,304
+payment_method,Credit Card,81546
+payment_method,Debit Card,60848
+payment_method,PayPal,42716
+payment_method,Apple Pay,29484
+payment_method,Cash,11226
+payment_method,,5819
+payment_method,cash,1668
+payment_method,paypal ,1663
+payment_method,credit card,1662
+payment_method,DEBIT CARD,1650
+payment_method,Credit-Card,1644
+payment_method,Cash ,1638
+payment_method,debit,1623
+payment_method,APPLEPAY,1613
+payment_method,CC,1585
+payment_method,Pay Pal,1524
+payment_method,NULL,437
+payment_method,?,428
+payment_method,N/A,425
+payment_method, ,401
+payment_method,Unknown,400
+payment_status,Paid,199839
+payment_status,Pending,22008
+payment_status,Refunded,14474
+payment_status,Failed,7429
+payment_status,payment pending,1305
+payment_status,re-funded,1295
+payment_status,paid,1250
+payment_status,failed ,1222
+payment_status,PAID,1178
+order_status,Delivered,168009
+order_status,Shipped,28865
+order_status,Processing,21701
+order_status,Cancelled,14351
+order_status,Returned,7083
+order_status, Processing ,1477
+order_status,delivered,1467
+order_status,In Transit,1420
+order_status,RETURN,1417
+order_status,canceled,1416
+order_status,DELIVERED,1413
+order_status,Delivred,1381
+state,CA,49069
+state,TX,48975
+state,AZ,24692
+state,MA,24677
+state,NY,24652
+state,IL,24622
+state,WA,24432
+state,FL,24411
+state,XX,565
+state,tx,505
+state,unknown,493
+state,New York,489
+state,CA ,485
+state,California,454
+state,?,324
+state,Unknown,304
+state,NULL,293
+state, ,287
+state,N/A,271
+city,Phoenix,24428
+city,Boston,24351
+city,New York,24324
+city,Chicago,24323
+city,San Francisco,24259
+city,Los Angeles,24217
+city,Austin,24204
+city,Houston,24160
+city,Seattle,24127
+city,Miami,24116
+city,Seattle ,982
+city,SF,979
+city,chiCAGO,947
+city,LOS ANGELES,946
+city,Los Angles,918
+city,Miama,917
+city,AUSTIN,902
+city,new york,900
+sales_channel,Website,91729
+sales_channel,Mobile App,79468
+sales_channel,Marketplace,53167
+sales_channel,In Store,16894
+sales_channel,Marketplace ,1502
+sales_channel,mobile-app,1493
+sales_channel,APP,1479
+sales_channel,WebSite,1466
+sales_channel,web,1416
+sales_channel,store,1386

@@ -1,0 +1,275 @@
+{
+  "status": "STRUCTURALLY_CONSISTENT",
+  "checks": {
+    "schema_and_column_order": true,
+    "default_row_count": true,
+    "default_duplicate_count": true,
+    "sequential_original_order_ids": true,
+    "tail_is_exact_copy_of_earlier_rows": true,
+    "product_id_name_catalogue": true,
+    "all_28_products_observed": true,
+    "valid_order_dates_within_declared_range": true,
+    "age_values_compatible_with_base_or_injections": true,
+    "quantity_values_compatible_with_base_or_injections": true,
+    "csv_unchanged_during_check": true,
+    "generator_unchanged_during_check": true,
+    "existing_app_mapping_agrees_with_generator_catalogue": true
+  },
+  "csv_sha256": "0a8fdf5aabab5187c4e1f481ef708f3cec78f8af2b7f835c001b0a9d2a7611ef",
+  "generator_sha256": "2b5aec6a545bb5f52468a4c540afc012327ded39e112b24f34a9c5766fa3e118",
+  "csv_rows": 250000,
+  "csv_columns": 24,
+  "script_defaults": {
+    "n_rows": 250000,
+    "seed": 42,
+    "duplicate_fraction": 0.008
+  },
+  "exact_duplicate_rows": 2000,
+  "distinct_products": 28,
+  "product_categories": 7,
+  "product_id_name_mismatches": 0,
+  "unknown_product_ids": 0,
+  "valid_order_date_min": "2024-01-01",
+  "valid_order_date_max": "2026-10-31",
+  "rows_after_existing_cleaner": 248000,
+  "observed_cleaning_rules": [
+    {
+      "rule": "order_id: missing token",
+      "affected_rows": 0
+    },
+    {
+      "rule": "customer_id: missing token",
+      "affected_rows": 0
+    },
+    {
+      "rule": "order_date: missing token",
+      "affected_rows": 0
+    },
+    {
+      "rule": "ship_date: missing token",
+      "affected_rows": 40950
+    },
+    {
+      "rule": "product_id: missing token",
+      "affected_rows": 0
+    },
+    {
+      "rule": "product_category: missing token",
+      "affected_rows": 4954
+    },
+    {
+      "rule": "product_name: missing token",
+      "affected_rows": 0
+    },
+    {
+      "rule": "quantity: missing token",
+      "affected_rows": 458
+    },
+    {
+      "rule": "unit_price_usd: missing token",
+      "affected_rows": 4435
+    },
+    {
+      "rule": "discount_pct: missing token",
+      "affected_rows": 2938
+    },
+    {
+      "rule": "shipping_cost_usd: missing token",
+      "affected_rows": 2875
+    },
+    {
+      "rule": "order_total_usd: missing token",
+      "affected_rows": 2689
+    },
+    {
+      "rule": "payment_method: missing token",
+      "affected_rows": 7910
+    },
+    {
+      "rule": "payment_status: missing token",
+      "affected_rows": 0
+    },
+    {
+      "rule": "order_status: missing token",
+      "affected_rows": 0
+    },
+    {
+      "rule": "state: missing token",
+      "affected_rows": 1972
+    },
+    {
+      "rule": "city: missing token",
+      "affected_rows": 0
+    },
+    {
+      "rule": "postal_code: missing token",
+      "affected_rows": 6662
+    },
+    {
+      "rule": "customer_age: missing token",
+      "affected_rows": 7926
+    },
+    {
+      "rule": "customer_email: missing token",
+      "affected_rows": 12512
+    },
+    {
+      "rule": "phone_number: missing token",
+      "affected_rows": 10449
+    },
+    {
+      "rule": "sales_channel: missing token",
+      "affected_rows": 0
+    },
+    {
+      "rule": "warehouse_id: missing token",
+      "affected_rows": 6235
+    },
+    {
+      "rule": "delivery_days: missing token",
+      "affected_rows": 536
+    },
+    {
+      "rule": "exact duplicate removal",
+      "affected_rows": 2000
+    },
+    {
+      "rule": "conflicting order ID quarantine",
+      "affected_rows": 0
+    },
+    {
+      "rule": "product_category: normalized label",
+      "affected_rows": 11418
+    },
+    {
+      "rule": "payment_method: normalized label",
+      "affected_rows": 14506
+    },
+    {
+      "rule": "payment_status: normalized label",
+      "affected_rows": 6206
+    },
+    {
+      "rule": "order_status: normalized label",
+      "affected_rows": 8448
+    },
+    {
+      "rule": "state: normalized label",
+      "affected_rows": 1442
+    },
+    {
+      "rule": "city: normalized label",
+      "affected_rows": 6461
+    },
+    {
+      "rule": "sales_channel: normalized label",
+      "affected_rows": 7181
+    },
+    {
+      "rule": "invalid state",
+      "affected_rows": 560
+    },
+    {
+      "rule": "quantity: unparseable",
+      "affected_rows": 0
+    },
+    {
+      "rule": "quantity: impossible",
+      "affected_rows": 1800
+    },
+    {
+      "rule": "unit_price_usd: unparseable",
+      "affected_rows": 1173
+    },
+    {
+      "rule": "unit_price_usd: impossible",
+      "affected_rows": 1131
+    },
+    {
+      "rule": "discount_pct: unparseable",
+      "affected_rows": 0
+    },
+    {
+      "rule": "discount_pct: impossible",
+      "affected_rows": 2524
+    },
+    {
+      "rule": "shipping_cost_usd: unparseable",
+      "affected_rows": 0
+    },
+    {
+      "rule": "shipping_cost_usd: impossible",
+      "affected_rows": 717
+    },
+    {
+      "rule": "order_total_usd: unparseable",
+      "affected_rows": 0
+    },
+    {
+      "rule": "order_total_usd: impossible",
+      "affected_rows": 156
+    },
+    {
+      "rule": "customer_age: unparseable",
+      "affected_rows": 611
+    },
+    {
+      "rule": "customer_age: impossible",
+      "affected_rows": 1752
+    },
+    {
+      "rule": "delivery_days: unparseable",
+      "affected_rows": 0
+    },
+    {
+      "rule": "delivery_days: impossible",
+      "affected_rows": 1067
+    },
+    {
+      "rule": "order_date: invalid or future",
+      "affected_rows": 3231
+    },
+    {
+      "rule": "ship_date: invalid or future",
+      "affected_rows": 2334
+    },
+    {
+      "rule": "flag_ship_before_order",
+      "affected_rows": 0
+    },
+    {
+      "rule": "flag_total_inconsistent",
+      "affected_rows": 9062
+    },
+    {
+      "rule": "flag_delivery_mismatch",
+      "affected_rows": 192248
+    },
+    {
+      "rule": "flag_outlier_order_total_usd",
+      "affected_rows": 26109
+    },
+    {
+      "rule": "flag_outlier_unit_price_usd",
+      "affected_rows": 19914
+    },
+    {
+      "rule": "flag_outlier_quantity",
+      "affected_rows": 0
+    }
+  ],
+  "verification_scope": "Static AST inspection plus read-only checks of the supplied CSV. Generator not imported or run; dataset not regenerated. Historical seed, command, generation date, dependency versions and byte-identical reproduction are not independently verified.",
+  "user_confirmed_origin": "Synthetic dataset generated with ChatGPT-assisted Python code; user supplied scripts/generate_dirty_ecommerce.py as original generation script.",
+  "external_source_url": null,
+  "licence": "No external third-party dataset licence; formal public distribution licence not yet selected",
+  "instructor_approval": "Written instructor approval to use the synthetic dataset for CDS 4003 confirmed by the team; approval date and evidence reference not provided",
+  "user_confirmed_usage": {
+    "intended_use": "Academic and educational use for the CDS 4003 project",
+    "dataset_content": "Simulated e-commerce records; no real customer information used (team-confirmed)",
+    "external_third_party_dataset_licence": "None",
+    "formal_public_distribution_licence": "Not yet selected",
+    "public_distribution_permission": "Authorized by the user for project code, the synthetic dataset sample and the trained model on GitHub and Streamlit Community Cloud; private information, credentials and unnecessary raw data are excluded",
+    "instructor_approval": "Written instructor approval to use the synthetic dataset for CDS 4003 confirmed by the team; approval date and evidence reference not provided"
+  },
+  "public_distribution_permission": "Authorized by the user for project code, the synthetic dataset sample and the trained model on GitHub and Streamlit Community Cloud; private information, credentials and unnecessary raw data are excluded"
+}

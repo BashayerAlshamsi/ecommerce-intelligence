@@ -1,0 +1,17 @@
+{
+  "postal_code": {
+    "missing_or_placeholder": 6662,
+    "format_review_rows": 2515,
+    "action": "Excluded from modeling and public records; not repaired. Format validity does not verify ownership or existence."
+  },
+  "customer_email": {
+    "missing_or_placeholder": 12512,
+    "format_review_rows": 3252,
+    "action": "Excluded from modeling and public records; not repaired. Format validity does not verify ownership or existence."
+  },
+  "phone_number": {
+    "missing_or_placeholder": 10449,
+    "format_review_rows": 3075,
+    "action": "Excluded from modeling and public records; not repaired. Format validity does not verify ownership or existence."
+  }
+}
