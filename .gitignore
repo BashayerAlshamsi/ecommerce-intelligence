@@ -48,3 +48,4 @@ Thumbs.db
 .idea/
 .vscode/
 outputs/deployment/local_environment.json
+outputs/online_review/*.png

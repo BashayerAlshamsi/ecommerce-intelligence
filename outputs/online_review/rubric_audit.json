@@ -1,0 +1,84 @@
+{
+  "reference_document": "CDS4003_Student_Project_202610.docx",
+  "reference_sha256": "395d3c3d72b4fd760a470686940dc3daaaf2a1aa210dc89fee0ac9788b99ac5f",
+  "scope": "Official seven-stage group technical evidence; no grade assigned; student academic work remains independent",
+  "group_marks_total": 30,
+  "criteria": [
+    {
+      "criterion": "Business problem formulation",
+      "marks": 3,
+      "technical_evidence": "Pre-pricing regression task, measurable model-error outputs, explicitly excluded leakage fields",
+      "remaining": "Student-written SMART objectives, stakeholder value/threshold and milestone 1 approval"
+    },
+    {
+      "criterion": "Data collection and justification",
+      "marks": 3,
+      "technical_evidence": "250000 rows, 24 columns; synthetic source, original generator, dictionary, intentional issues and consistency checks documented",
+      "remaining": "Genuine real-dataset-search/rejection evidence; approval reference/date/prior timing; remaining milestone 2 evidence; formal public licence not selected"
+    },
+    {
+      "criterion": "Understanding and cleaning",
+      "marks": 4.5,
+      "technical_evidence": "Systematic before/after/rule reports; 2000 exact duplicates removed; invalid/mixed formats and contradiction/outlier flags; train-only feature imputation",
+      "remaining": "Student rationale and review of retained contradictions/outliers; milestone 3 evidence"
+    },
+    {
+      "criterion": "EDA and features",
+      "marks": 4.5,
+      "technical_evidence": "Full-data summaries/figures and selected engineered-feature validation ablation",
+      "remaining": "Student-written interpretations/feature justification; no claim engineered features improved Linear Regression"
+    },
+    {
+      "criterion": "Model development",
+      "marks": 6,
+      "technical_evidence": "Dummy baseline and three ML families; chronological holdout; validation model selection; saved fitted pipeline",
+      "remaining": "Student justification and milestone 4; confirm prediction-time feature availability"
+    },
+    {
+      "criterion": "Tuning/evaluation",
+      "marks": 4.5,
+      "technical_evidence": "Tree/forest grids, three time-aware CV folds, before/after metrics, test residual/global-importance/subgroup diagnostics",
+      "remaining": "Student business/error analysis and recommendations; candidate boosting improvement remains development-only"
+    },
+    {
+      "criterion": "Streamlit deployment",
+      "marks": 4.5,
+      "technical_evidence": "Public GitHub and Cloud URLs; pages/controls checked in separate application report; matching published model/sample/generator; initial Actions passed",
+      "remaining": "Push current About/README changes, check subsequent Actions/Cloud rebuild; owner verify Cloud repository/main/app/app.py setting; milestone 5 approval"
+    }
+  ],
+  "github_history": {
+    "observed_commit_count": 1,
+    "observed_github_author_logins": [
+      "BashayerAlshamsi"
+    ],
+    "remaining": "Each team member must make genuine own contributions/commits; planned roles are not contribution evidence"
+  },
+  "unchanged_hash_checks": {
+    ".streamlit/config.toml": true,
+    "models/best_model.joblib": true,
+    "models/model_metadata.json": true,
+    "data/raw/dirty_ecommerce_250k.csv": true,
+    "notebooks/01_data_understanding.ipynb": true,
+    "notebooks/02_data_preparation.ipynb": true,
+    "notebooks/03_eda_feature_engineering.ipynb": true,
+    "notebooks/04_model_development.ipynb": true,
+    "notebooks/05_model_tuning_evaluation.ipynb": true,
+    "Data_Science_Final_Project.ipynb": true
+  },
+  "ui_css_preserved": true,
+  "ui_label_only_change": "ACTIVE MODEL \u00b7 LOCAL ONLY \u2192 ACTIVE MODEL \u00b7 SAVED PIPELINE",
+  "selected_model": "Random Forest tuned",
+  "unchanged_test_metrics": {
+    "MAE": 357.7076697543366,
+    "MSE": 802220.350359395,
+    "RMSE": 895.6675445495359,
+    "R2": 0.2758979009166429
+  },
+  "public_endpoints": {
+    "repository": "https://github.com/BashayerAlshamsi/ecommerce-intelligence",
+    "application": "https://cds4003-ecommerce-intelligence.streamlit.app/"
+  },
+  "actual_online_checks": "outputs/online_review/application.json",
+  "written_assessment": "Group report and independent individual Parts A/B/C must be written by students; do not generate academic explanations or reflections."
+}

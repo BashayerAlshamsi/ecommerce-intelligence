@@ -153,3 +153,12 @@ def test_original_artifacts_preserved():
         if not (ROOT/path).exists() and path.startswith('data/raw/'):
             continue  # Private source data is intentionally absent from a clean clone.
         assert hashlib.sha256((ROOT/path).read_bytes()).hexdigest()==digest,path
+
+def test_about_page_has_confirmed_public_links():
+    from app.project_info import GITHUB_URL, LIVE_APP_URL
+    at=app_at('About Project')
+    content='\n'.join(item.value for item in at.markdown)
+    assert f'[GitHub repository]({GITHUB_URL})' in content
+    assert f'[Live Streamlit application]({LIVE_APP_URL})' in content
+    assert GITHUB_URL in at.text_area[0].value and LIVE_APP_URL in at.text_area[0].value
+    assert not any(item.value=='Not performed' for item in at.caption)

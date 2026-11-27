@@ -7,6 +7,7 @@ README.md
 app/__init__.py
 app/app.py
 app/logic.py
+app/project_info.py
 app/ui.py
 data/raw/.gitkeep
 data/sample_data.csv
@@ -76,6 +77,12 @@ outputs/metrics/ui_monthly_full.csv
 outputs/metrics/validation.csv
 outputs/metrics/value_by_product_category.csv
 outputs/metrics/value_by_state.csv
+outputs/online_review/application.json
+outputs/online_review/preservation.json
+outputs/online_review/repository.json
+outputs/online_review/rubric_audit.json
+outputs/online_review/verification.json
+outputs/ui_review/application.json
 outputs/ui_review/browser_results.json
 outputs/ui_review/preserved_hashes.json
 outputs/ui_review/verification.json
@@ -86,6 +93,7 @@ requirements-training.txt
 requirements.txt
 scripts/check_deployment.py
 scripts/generate_dirty_ecommerce.py
+scripts/verify_public_repository.py
 scripts/verify_synthetic_dataset.py
 src/__init__.py
 src/audit.py
@@ -97,6 +105,7 @@ src/model_evaluation.py
 src/model_investigation.py
 src/model_training.py
 src/ui_data.py
+tests/browser_live_review.py
 tests/browser_ui_review.py
 tests/test_deployment.py
 tests/test_project.py

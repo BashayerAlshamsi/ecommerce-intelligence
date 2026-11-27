@@ -1,0 +1,34 @@
+{
+  "checked_at": "2026-11-27T20:54:06.894681+04:00",
+  "repository_url": "https://github.com/BashayerAlshamsi/ecommerce-intelligence",
+  "method": "Unauthenticated read-only GitHub API; no credentials used",
+  "errors": [],
+  "status": "PASS",
+  "public": true,
+  "default_branch": "main",
+  "head_sha": "71c8301ca7c4e727ace8545180cda8a69d03dadd",
+  "file_count": 104,
+  "largest_file_bytes": 2209017,
+  "excluded_paths_found": [],
+  "published_artifacts_match_local": {
+    "models/best_model.joblib": true,
+    "models/model_metadata.json": true,
+    "data/sample_data.csv": true,
+    "scripts/generate_dirty_ecommerce.py": true
+  },
+  "has_generator_dictionary_issue_list": true,
+  "actions_runs": [
+    {
+      "name": "Project checks",
+      "status": "completed",
+      "conclusion": "success",
+      "html_url": "https://github.com/BashayerAlshamsi/ecommerce-intelligence/actions/runs/46035991541",
+      "head_sha": "71c8301ca7c4e727ace8545180cda8a69d03dadd"
+    }
+  ],
+  "visible_commit_count_up_to_100": 1,
+  "unique_github_author_logins": [
+    "BashayerAlshamsi"
+  ],
+  "commit_emails_all_github_noreply": true
+}

@@ -1,24 +1,16 @@
 {
-  "status": "Public release authorized; final privacy checks and GitHub/Streamlit account authentication in progress",
+  "status": "Published; verified local About/status/Reset updates pending manual commit/push and Cloud rebuild",
   "git": {
     "branch": "main",
-    "staged_file_count": 104,
-    "commits": 0,
-    "remotes": 0,
-    "published": false
+    "remote_url": "https://github.com/BashayerAlshamsi/ecommerce-intelligence.git",
+    "verified_public_head": "71c8301ca7c4e727ace8545180cda8a69d03dadd",
+    "verified_public_commit_count": 1,
+    "remote_present": true,
+    "published": true,
+    "local_final_updates_pending_push": true
   },
   "entrypoint": "app/app.py",
   "cloud_python_selection": "3.15 (Advanced settings)",
-  "local_clean_runtime": {
-    "python": "3.15.0",
-    "platform": "macOS ARM64; isolated runtime-plus-pytest virtual environment",
-    "pip_check": "No broken requirements found",
-    "regression_tests": "..............................                                           [100%]\n30 passed in 19.50s",
-    "raw_source_csv_present": false,
-    "full_processed_csv_present": false,
-    "preflight": "PASS",
-    "genuine_predictions_checked": 28
-  },
   "linux_dependency_check": {
     "status": "PASS",
     "target": "CPython 3.15 / Linux x86_64",
@@ -56,11 +48,11 @@
   },
   "github_file_limit_bytes": 104857600,
   "remaining_user_steps": [
-    "In VS Code Source Control, create the initial local commit from the reviewed staged files using the prepared message.",
-    "Create the initial commit in VS Code, then use Publish to GitHub for a public repository under the existing release authorization.",
-    "Connect Streamlit Community Cloud to that repository and deploy main / app/app.py with Python 3.15.",
-    "Verify the actual public URLs and record them in README.",
-    "Complete remaining student-authored academic evidence; no approvals or search history are fabricated."
+    "Review staged changes and commit in VS Code using the configured no-reply identity.",
+    "Push to existing origin/main; do not create another repository or amend the initial commit.",
+    "Wait for Actions success and Cloud rebuild; verify About links, prediction Reset, filters and downloads at the live URL.",
+    "Confirm Cloud source settings use the same repository/main/app/app.py; record milestone 5 approval.",
+    "Complete genuine dataset-search/milestone/contribution evidence and student-written reports."
   ],
   "instructions": "docs/deployment.md",
   "provenance_update": {
@@ -79,22 +71,56 @@
     }
   },
   "latest_preparation_check": {
-    "regression_tests": "................................                                         [100%]\n32 passed in 19.31s",
+    "regression_tests": ".................................                                        [100%]\n33 passed in 20.72s",
     "preflight": "PASS",
     "instructor_synthetic_use_approval": "Confirmed by the team",
     "public_distribution_permission": "Authorized by the user for project code, the synthetic dataset sample and the trained model on GitHub and Streamlit Community Cloud; private information, credentials and unnecessary raw data are excluded",
     "formal_public_distribution_licence": "Not yet selected",
     "remote_configured": false,
-    "published": false
+    "published": false,
+    "repository_verified": true,
+    "public_application_prediction_verified": true,
+    "current_live_reset": "Stale displayed quantity found; corrected in local source and browser-tested, pending push"
   },
   "release_readiness": {
     "authorization": "User authorized public GitHub publication and Streamlit Community Cloud deployment of code/sample/model",
     "privacy_model_preflight": "PASS",
     "documentation_tests": ".....                                                                    [100%]\n5 passed in 0.23s",
-    "github_account_connection": "User will authenticate manually through VS Code built-in GitHub functionality; not independently verified",
-    "commit_identity": "User-confirmed GitHub no-reply email and existing public author name configured locally; effective author and committer verified. Global settings unchanged.",
-    "repository_created": false,
-    "cloud_app_deployed": false,
-    "publishing_workflow": "Manual VS Code Publish to GitHub; no GitHub plugin or CLI installation requested"
+    "github_account_connection": "Repository publicly verified",
+    "commit_identity": "Initial published author/committer use GitHub no-reply addresses",
+    "repository_created": true,
+    "cloud_app_deployed": true,
+    "publishing_workflow": "User manually commits/pushes final updates through VS Code",
+    "pending": "Push current links/status/reset fix, then confirm Actions and Cloud rebuild and recheck live Reset/About."
+  },
+  "historical_local_clean_runtime": {
+    "python": "3.15.0",
+    "platform": "macOS ARM64; isolated runtime-plus-pytest virtual environment",
+    "pip_check": "No broken requirements found",
+    "regression_tests": "..............................                                           [100%]\n30 passed in 19.50s",
+    "raw_source_csv_present": false,
+    "full_processed_csv_present": false,
+    "preflight": "PASS",
+    "genuine_predictions_checked": 28
+  },
+  "current_regression_tests": ".................................                                        [100%]\n33 passed in 20.72s",
+  "public_repository_check": "outputs/online_review/repository.json",
+  "public_application_check": {
+    "report": "outputs/online_review/application.json",
+    "pages_loaded": 7,
+    "prediction_matches_saved_pipeline": true,
+    "live_reset_display_issue_observed": true,
+    "about_links_pending_push": true
+  },
+  "updated_local_browser_check": {
+    "report": "outputs/ui_review/application.json",
+    "status": "PASS",
+    "reset_quantity_verified": true,
+    "about_links_verified": true,
+    "mobile_check": true
+  },
+  "public_endpoints": {
+    "github": "https://github.com/BashayerAlshamsi/ecommerce-intelligence",
+    "streamlit": "https://cds4003-ecommerce-intelligence.streamlit.app/"
   }
 }

@@ -1,0 +1,74 @@
+{
+  "checked_at": "2026-11-27T21:06:03.118733+04:00",
+  "url": "http://127.0.0.1:8503",
+  "method": "Unauthenticated Chromium browser; read-only navigation, filtering, downloads and model inference",
+  "pages": {
+    "Home": {
+      "loaded": true,
+      "streamlit_exception": false
+    },
+    "Business Dashboard": {
+      "loaded": true,
+      "streamlit_exception": false
+    },
+    "Data Quality": {
+      "loaded": true,
+      "streamlit_exception": false
+    },
+    "EDA": {
+      "loaded": true,
+      "streamlit_exception": false
+    },
+    "Model Performance": {
+      "loaded": true,
+      "streamlit_exception": false
+    },
+    "Order Value Prediction": {
+      "loaded": true,
+      "streamlit_exception": false
+    },
+    "About Project": {
+      "loaded": true,
+      "streamlit_exception": false
+    }
+  },
+  "checks": {
+    "homepage_dashboard_navigation": true,
+    "category_filter_matches_sample": true,
+    "full_reference_unchanged_by_sample_filter": true,
+    "dashboard_reset": true,
+    "dependent_product_choices": true,
+    "live_prediction_matches_saved_pipeline": true,
+    "out_of_training_date_warning_for_default_date": true,
+    "unusual_quantity_warning": true,
+    "prediction_reset": true,
+    "mobile_no_horizontal_overflow": true
+  },
+  "downloads": [
+    "filtered_anonymized_sample.csv",
+    "quality_report.json",
+    "descriptive_statistics.csv"
+  ],
+  "browser_errors": [],
+  "http_status": 200,
+  "resolved_url": "http://127.0.0.1:8503/",
+  "app_in_frame": false,
+  "app_frame_origin": "http://127.0.0.1:8503/",
+  "about_github_link_present": true,
+  "about_live_link_present": true,
+  "prediction_example": {
+    "inputs": {
+      "product_category": "Electronics",
+      "product_name": "Headphones",
+      "state": "CA",
+      "sales_channel": "Website",
+      "quantity": 2,
+      "customer_age": 35,
+      "order_date": "2026-11-27"
+    },
+    "online": "$1,762.81",
+    "local_saved_pipeline": "$1,762.81"
+  },
+  "pending_updates": [],
+  "status": "PASS"
+}

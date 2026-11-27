@@ -114,7 +114,7 @@ def model_label(name):
 
 
 def model_banner(meta):
-    st.markdown('<span class="pill">ACTIVE MODEL · LOCAL ONLY</span><div class="model-name">'+escape(model_label(meta['selected_model']))+'</div>',unsafe_allow_html=True)
+    st.markdown('<span class="pill">ACTIVE MODEL · SAVED PIPELINE</span><div class="model-name">'+escape(model_label(meta['selected_model']))+'</div>',unsafe_allow_html=True)
 
 
 def quality_missing(q):

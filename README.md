@@ -39,7 +39,7 @@ These are planned responsibilities, not a statement of completed contributions. 
 - Data dictionary preparation
 - Documentation organization and formatting
 
-### Details awaiting confirmation
+### Dataset, approvals and publication details
 
 - Student-authored SMART objectives / success threshold / stakeholder: **TO COMPLETE**
 - Dataset origin: **Synthetic, generated using ChatGPT-assisted Python code** (confirmed by the team).
@@ -56,8 +56,9 @@ These are planned responsibilities, not a statement of completed contributions. 
 - Written instructor approval to use the synthetic dataset for CDS 4003: **CONFIRMED BY THE TEAM**.
 - Approval date / evidence reference: **NOT YET PROVIDED**; timing relative to generation has not been confirmed.
 - Milestone approvals: **STUDENTS TO ATTACH**
-- GitHub URL: **NOT PUBLISHED**
-- Live app URL: **NOT DEPLOYED**
+- GitHub repository: [BashayerAlshamsi/ecommerce-intelligence](https://github.com/BashayerAlshamsi/ecommerce-intelligence).
+- Live Streamlit application: [CDS 4003 E-commerce Intelligence](https://cds4003-ecommerce-intelligence.streamlit.app/).
+- Deployment status: **Published** on GitHub and Streamlit Community Cloud. All seven public pages and a saved-model prediction were verified. The live Reset control exposed a stale quantity display; its fix and the new About links pass local browser checks and remain pending the final push/rebuild. See [public checks](outputs/online_review/application.json) and [updated local browser checks](outputs/ui_review/application.json).
 
 ## Setup and execution
 The existing saved model was produced and tested with **Python 3.15.0**. Select **Python 3.15** explicitly in Streamlit Community Cloud Advanced settings. Runtime versions are pinned in `requirements.txt`, including scikit-learn, NumPy, SciPy and joblib. `requirements-training.txt` adds offline notebook/EDA tools, and `requirements-dev.txt` adds tests/browser tooling. `requirements-lock.txt` is an archive of the original full macOS development environment, not a Cloud lockfile.
@@ -129,14 +130,18 @@ tests/                             cleaning, schema, prediction, UI and deployme
 scripts/check_deployment.py         required-files, privacy, sizes and model preflight
 scripts/generate_dirty_ecommerce.py original team-supplied synthetic generator (not run during checks)
 scripts/verify_synthetic_dataset.py read-only generator/CSV consistency checks
-.github/workflows/checks.yml        future Ubuntu/Python 3.15 verification (no deployment)
+.github/workflows/checks.yml        Ubuntu/Python 3.15 checks (passed for initial published commit)
 .streamlit/config.toml             navy/blue/white theme
 ```
 
 The dashboard explicitly reports a filtered anonymized sample. Full-data EDA and summaries are separate. The customer KPI is an unfiltered aggregate computed locally; persistent customer identifiers, emails, telephone numbers, city and postal codes are excluded from deployment data. Do not expose raw data or notebook outputs containing private records.
 
 ## Deployment and remaining requirements
-Follow [deployment steps](docs/deployment.md) and the [rubric checklist](docs/student_review_checklist.md). Select Python 3.15 explicitly in Cloud Advanced settings. Linux/Python 3.15 binary-wheel resolution has been checked for the runtime pins; actual Cloud execution is still pending. Changing sklearn versions requires a separately validated compatible model environment. Publish from the same GitHub repository using `app/app.py`. The user has authorized public GitHub publication and Streamlit Community Cloud deployment of the code, synthetic sample and trained model; account authentication is still required. The local repository is prepared on `main` with reviewed files staged. There are no commits or remotes yet; no public deployment or student contribution history has been fabricated.
+The public repository is [BashayerAlshamsi/ecommerce-intelligence](https://github.com/BashayerAlshamsi/ecommerce-intelligence), and the application is [live on Streamlit Community Cloud](https://cds4003-ecommerce-intelligence.streamlit.app/). The repository uses `main`, with `app/app.py` as the app entrypoint. The published model, metadata, sample and generator match the checked local artifacts. GitHub Actions passed on the initial published commit `71c8301`. See [repository verification](outputs/online_review/repository.json), [application verification](outputs/online_review/application.json), and the [official-rubric technical checklist](docs/student_review_checklist.md).
+
+The published snapshot’s Reset button cleared the estimate but could retain an old quantity in the browser. The local fix explicitly resets widget state; it passes real-browser quantity/reset checks without changing the model or design. Recheck it online after the final push.
+
+The original model environment is Python 3.15; dependencies remain pinned and no model was retrained during deployment verification. Follow [VS Code update/push instructions](docs/deployment.md) to publish these final documentation/About-page edits. They are local changes until committed and pushed, after which Community Cloud can rebuild from the same repository. Existing historical verification files are retained as snapshots; the latest public checks are under `outputs/online_review/`.
 
 The team confirmed that the dataset is synthetic and supplied its original ChatGPT-assisted Python generator. Obtain the existing CSV from the team and verify the SHA-256 above; there is no external dataset source URL. The generator is retained as provenance evidence and was not executed to replace or regenerate the dataset. Static source inspection and read-only CSV checks found matching schema, row count, duplicate construction, product catalogue, valid date range and injected-value types. These establish structural consistency, not the historical seed or byte-identical reproduction. See [the verification report](outputs/data_quality/generator_consistency.json). Academic/educational use is confirmed; no external third-party dataset licence applies, and no formal public distribution licence has been selected. Written instructor approval for synthetic dataset use in CDS 4003 is confirmed by the team. Public release of code, the synthetic sample and trained model is authorized. Genuine dataset-search evidence remains pending; approval date/evidence and timing relative to generation have not been provided.
 
@@ -159,7 +164,7 @@ python -m src.ui_data
 streamlit run app/app.py --server.port 8502 --server.address 127.0.0.1
 ```
 
-Open **http://127.0.0.1:8502**. This is a local preview; nothing has been published or deployed publicly.
+Open **http://127.0.0.1:8502** for local checks, or use the [published Streamlit application](https://cds4003-ecommerce-intelligence.streamlit.app/).
 
 The dashboard separates filtered **10,000-row sample** KPIs/charts from **unfiltered full-cleaned-dataset** reference cards. Missing order values are omitted from monetary sums/means; the count of valid monetary values is shown. Undated records have an explicit include/exclude control. Filters do not alter the full-data reference cards. Downloads contain anonymized data only.
 
@@ -182,4 +187,4 @@ See [the exact handoff steps](docs/deployment.md) and [machine-readable prefligh
 
 The app requires `data/sample_data.csv`, the saved `models/` artifacts, `outputs/metrics/ui_context.json`, quality/mapping evidence, metrics and figures. These are included in the locally prepared repository. Neither the original CSV nor full processed data is required to run the saved app or its regression suite. Application design, styling, configuration, saved model and historical metrics are preserved. The report cache now invalidates when an artifact changes, so corrected privacy-safe summaries replace older cached results. Identifier/contact columns were removed from the descriptive summary and its export code.
 
-No external publication has occurred. Team names and planned roles, synthetic origin, absence of an external source URL and the original generator are now confirmed. Academic/educational use and the absence of a third-party dataset licence are confirmed. A formal public distribution licence has not been selected. Written instructor approval for using the synthetic dataset in CDS 4003 is confirmed by the team. Public release of code, the synthetic sample and trained model is authorized. Other milestone approvals, historical generation details and genuine real-dataset-search evidence remain pending; the written approval document/reference and date have not been supplied. Academic explanations remain for students to write. No licence, approval, remote URL or completed contribution evidence is invented.
+GitHub publication and Streamlit deployment are complete as reported by the team; independent online verification and its exact scope are recorded above. Team names and planned roles, synthetic origin, absence of an external source URL and the original generator are now confirmed. Academic/educational use and the absence of a third-party dataset licence are confirmed. A formal public distribution licence has not been selected. Written instructor approval for using the synthetic dataset in CDS 4003 is confirmed by the team. Public release of code, the synthetic sample and trained model is authorized. Other milestone approvals, historical generation details and genuine real-dataset-search evidence remain pending; the written approval document/reference and date have not been supplied. Academic explanations remain for students to write. No licence, approval, remote URL or completed contribution evidence is invented.

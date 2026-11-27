@@ -1,0 +1,33 @@
+{
+  "repository": "PASS",
+  "public_pages_verified": 7,
+  "public_prediction": {
+    "inputs": {
+      "product_category": "Electronics",
+      "product_name": "Headphones",
+      "state": "CA",
+      "sales_channel": "Website",
+      "quantity": 2,
+      "customer_age": 35,
+      "order_date": "2026-11-27"
+    },
+    "online": "$1,762.81",
+    "local_saved_pipeline": "$1,762.81"
+  },
+  "public_scope": {
+    "homepage_dashboard_navigation": true,
+    "category_filter_matches_sample": true,
+    "full_reference_unchanged_by_sample_filter": true,
+    "dashboard_reset": true,
+    "dependent_product_choices": true,
+    "live_prediction_matches_saved_pipeline": true,
+    "out_of_training_date_warning_for_default_date": true,
+    "unusual_quantity_warning": true
+  },
+  "public_issue": "Reset can retain old visible quantity despite clearing the estimate.",
+  "local_fix": "Explicit default assignments replace deleted widget keys; no model/design change.",
+  "local_browser": "PASS",
+  "local_regression_tests": ".................................                                        [100%]\n33 passed in 20.72s",
+  "current_live_update_status": "About links, public labels and Reset fix are local changes awaiting user commit/push and Cloud rebuild.",
+  "rubric_audit": "outputs/online_review/rubric_audit.json"
+}

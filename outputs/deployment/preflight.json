@@ -1,8 +1,8 @@
 {
   "status": "PASS",
   "errors": [],
-  "candidate_files": 104,
-  "candidate_total_bytes": 6723631,
+  "candidate_files": 113,
+  "candidate_total_bytes": 6762530,
   "largest_files": [
     {
       "path": "models/best_model.joblib",
@@ -40,7 +40,7 @@
   "model_sha256": "79cad676426f930d640bcf7713aff1fae13d4b1be49d7da1ae89f15f5fc426da",
   "ui_context_metadata_hash_matches": true,
   "git_branch": "main",
-  "git_remotes_present": false,
+  "git_remotes_present": true,
   "private_paths_ignored": [
     "data/raw/dirty_ecommerce_250k.csv",
     "data/processed/cleaned_anonymized.csv",
@@ -57,7 +57,7 @@
     "Formal public distribution licence not selected; genuine real-dataset-search evidence pending",
     "Written synthetic-use approval date/evidence reference and prior timing; remaining instructor milestones",
     "Historical generation details and student-authored academic explanations",
-    "GitHub/Streamlit account authentication and verification of the actual public URLs"
+    "Final About-page/documentation updates must be committed and pushed; check Cloud rebuild after pushing"
   ],
   "public_release_authorization": "User authorized code, synthetic sample and trained model on GitHub and Streamlit Community Cloud; private information, credentials and unnecessary raw data excluded",
   "privacy_scope": "Direct identifiers, contact-like values, high-confidence credentials, notebook errors and private paths checked in Git candidates. Quasi-identifiers and model artifacts still require owner/rights review."

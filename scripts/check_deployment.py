@@ -19,7 +19,7 @@ import warnings
 ROOT=Path(__file__).resolve().parents[1]
 sys.path.insert(0,str(ROOT))
 REQUIRED=[
-    'app/app.py','app/ui.py','app/logic.py','.streamlit/config.toml','requirements.txt',
+    'app/app.py','app/ui.py','app/logic.py','app/project_info.py','.streamlit/config.toml','requirements.txt',
     'data/sample_data.csv','models/best_model.joblib','models/model_metadata.json',
     'outputs/metrics/ui_context.json','outputs/data_quality/quality_report.json',
     'outputs/data_quality/product_category_mapping.csv',
@@ -136,7 +136,7 @@ def inspect():
         'python':sys.version.split()[0],'runtime_versions':versions,'model_predictions_checked':len(predictions),'model_sha256':hashlib.sha256((ROOT/'models/best_model.joblib').read_bytes()).hexdigest(),
         'ui_context_metadata_hash_matches':digest==context['metadata_sha256'],'git_branch':subprocess.run(['git','-C',str(ROOT),'symbolic-ref','--quiet','--short','HEAD'],capture_output=True,text=True).stdout.strip() or 'detached HEAD',
         'git_remotes_present':bool(git('remote').strip()),'private_paths_ignored':ignore_probes,
-        'publication_evidence_pending':['Formal public distribution licence not selected; genuine real-dataset-search evidence pending','Written synthetic-use approval date/evidence reference and prior timing; remaining instructor milestones','Historical generation details and student-authored academic explanations','GitHub/Streamlit account authentication and verification of the actual public URLs'],
+        'publication_evidence_pending':['Formal public distribution licence not selected; genuine real-dataset-search evidence pending','Written synthetic-use approval date/evidence reference and prior timing; remaining instructor milestones','Historical generation details and student-authored academic explanations','Final About-page/documentation updates must be committed and pushed; check Cloud rebuild after pushing'],
         'public_release_authorization':'User authorized code, synthetic sample and trained model on GitHub and Streamlit Community Cloud; private information, credentials and unnecessary raw data excluded',
         'privacy_scope':'Direct identifiers, contact-like values, high-confidence credentials, notebook errors and private paths checked in Git candidates. Quasi-identifiers and model artifacts still require owner/rights review.'}
     return result

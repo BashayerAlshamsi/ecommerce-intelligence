@@ -1,4 +1,4 @@
-"""Local business intelligence application. Loads artifacts; never trains on startup."""
+"""Published business intelligence application. Loads artifacts; never trains on startup."""
 import sys
 from pathlib import Path
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]))
@@ -14,6 +14,7 @@ import plotly.express as px
 import streamlit as st
 from src.data_understanding import ROOT
 from app.logic import FILTER_FIELDS, filter_orders, validate_order, input_warnings
+from app.project_info import GITHUB_URL, LIVE_APP_URL
 from app.ui import (TITLE,NAV,COLORS,apply_style,header,scope,kpis,metrics_cards,chart,
                     importance_chart,model_banner,model_label,quality_missing)
 
@@ -50,8 +51,19 @@ def clear_prediction(): st.session_state.pop('prediction_result',None)
 
 
 def reset_prediction():
-    for key in list(st.session_state):
-        if key.startswith('input_') or key=='prediction_result': del st.session_state[key]
+    # Explicit assignments tell the browser to replace edited widget values.
+    # Deleting keys can reset Python state while leaving stale frontend values.
+    category = meta['categories']['product_category'][0]
+    st.session_state.update({
+        'input_product_category': category,
+        'input_product_name': context['product_category_mapping'][category][0],
+        'input_state': meta['categories']['state'][0],
+        'input_sales_channel': meta['categories']['sales_channel'][0],
+        'input_quantity': 1,
+        'input_age': 35,
+        'input_date': datetime.datetime.now(ZoneInfo('Asia/Dubai')).date(),
+    })
+    clear_prediction()
 
 
 def reset_filters():
@@ -74,8 +86,8 @@ st.sidebar.markdown('<div class="brand"><div class="brand-mark">C</div><div><div
 page=st.sidebar.radio('Workspace',list(NAV),format_func=lambda name:f'{NAV[name]}   {name}',key='navigation')
 st.sidebar.divider()
 st.sidebar.caption('CDS 4003 · E-commerce analytics')
-st.sidebar.markdown('<span class="pill">LOCAL PREVIEW</span>',unsafe_allow_html=True)
-st.sidebar.caption('USD · Recorded gross order value\n\nData and model are loaded from verified local outputs.')
+st.sidebar.markdown('<span class="pill">PUBLIC APP AVAILABLE</span>',unsafe_allow_html=True)
+st.sidebar.caption('USD · Recorded gross order value\n\nData and model are loaded from saved project artifacts.')
 try:
     d=load_data(); meta,q,context=load_reports()
 except FileNotFoundError:
@@ -305,24 +317,36 @@ elif page=='About Project':
         st.subheader('A reproducible analytics project')
         st.write('An end-to-end technical workflow for inspecting e-commerce records, comparing regression models and presenting preliminary order value estimates.')
         st.markdown('**Course:** CDS 4003 · Data Science for Business Application')
+        st.markdown(f'[GitHub repository]({GITHUB_URL}) · [Live Streamlit application]({LIVE_APP_URL})')
         st.markdown('**Workflow:** inspect → clean → explore → engineer → compare → tune → serve')
         st.write('The Streamlit application reads anonymized data and a saved preprocessing/model pipeline. Fitting happens offline; no training occurs at app startup.')
         model_banner(meta)
     with right,st.container(border=True):
         st.subheader('Project status')
-        for title,status in [('Technical workflow','Implemented locally'),('Model evaluation','Computed from supplied dataset'),('GitHub publication','Not performed'),('Public deployment','Not performed'),('Source / licence / approvals','Student evidence required')]:
+        for title,status in [('Technical workflow','Implemented and published'),('Model evaluation','Computed from supplied synthetic dataset'),('GitHub publication','Published public repository'),('Public deployment','Published on Streamlit Community Cloud'),('Source / licence / approvals','Synthetic source documented; written use approval team-confirmed; formal licence not selected')]:
             st.markdown('**'+title+'**'); st.caption(status)
     setup,review,disclosure=st.tabs(['Technical facts','Student review','AI coding disclosure'])
     with setup:
         st.dataframe(pd.DataFrame([{'Package':p,'Tested version':v} for p,v in meta['versions'].items()]),hide_index=True,width='stretch')
         st.code('streamlit run app/app.py --server.port 8502 --server.address 127.0.0.1',language='bash')
-        st.caption('Navigation, plots and filtering run locally. No public hosting is enabled by this command.')
+        st.caption('This command runs a local copy. The published application is linked above.')
     with review:
-        st.text_area('Student review placeholders (copy edits into README to save)', 'Team / roles: TODO\nDataset source / licence: TODO\nInstructor approvals: TODO\nGitHub URL: TODO\nLive URL: TODO\nAI disclosure: Codex assisted with coding, debugging and technical validation; students must review and disclose usage in their own report.',height=230,key='about_review')
+        review_text = (
+            'Team / planned roles: Bashayer Eid Alshamsi – Project Lead & Machine Learning Developer; '
+            'Shaikha Ebraheem Alzaabi – Data Science & Analytics Lead; '
+            'Thamna Mohamed Almenhali – Data Analysis & Documentation Support.\n'
+            'Dataset: Synthetic, generated using ChatGPT-assisted Python code; no external dataset source URL.\n'
+            'Licence: No third-party dataset licence; formal public distribution licence not selected.\n'
+            'Approvals: Written synthetic-use approval and public code/sample/model release confirmed by the team; remaining milestone evidence pending.\n'
+            f'GitHub URL: {GITHUB_URL}\nLive URL: {LIVE_APP_URL}\n'
+            'AI disclosure: ChatGPT assisted with generator code; Codex assisted with project coding, debugging and technical validation. '
+            'Students write their own academic explanations and disclose coding support in their report.'
+        )
+        st.text_area('Student review placeholders (copy edits into README to save)', review_text,height=230,key='about_review')
         st.caption('This field is a review scratchpad for this session; it does not write to README or external systems.')
         st.download_button('Download student review checklist',(ROOT/'docs/student_review_checklist.md').read_text(),file_name='student_review_checklist.md',mime='text/markdown')
     with disclosure:
         st.write((ROOT/'docs/AI_CODING_LOG.md').read_text())
         st.info('Students must write their own academic interpretations, group report, individual assessment and reflections.')
 
-st.markdown('<div class="footer">Commerce Intelligence · CDS 4003 &nbsp; | &nbsp; USD · Recorded gross value ≠ realized revenue &nbsp; | &nbsp; Local preview only</div>',unsafe_allow_html=True)
+st.markdown('<div class="footer">Commerce Intelligence · CDS 4003 &nbsp; | &nbsp; USD · Recorded gross value ≠ realized revenue &nbsp; | &nbsp; Public app available</div>',unsafe_allow_html=True)
